@@ -4,6 +4,7 @@ import NewContactForm from "../Components/ContactForm/newContactForm";
 import { Navbar } from "../Components/Navbar/navbar";
 import { Footer } from "../Components/Footer/footer";
 import Head from "next/head";
+// import Head from "next/head";
 const myFont = localFont({ src: "../../Fonts/Montserrat-Medium.ttf" });
 
 const contactus = () => {
